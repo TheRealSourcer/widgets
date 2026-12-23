@@ -94,7 +94,7 @@ export class DesktopRenderer {
 
 		this._layer = new St.Widget({
 			style_class: 'widget-layer',
-			reactive: true,
+			reactive: false,
 			x_expand: true,
 			y_expand: true,
 		});
